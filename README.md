@@ -4,7 +4,7 @@ Hands free spotify controller
 
 Instructions:
 
-Use 2 pointer and middle finger to control
+Use pointer and middle finger to control
 
 Go from left to right to skip track
 
